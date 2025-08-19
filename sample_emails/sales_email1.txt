@@ -1,0 +1,16 @@
+Subject: Invoice for Order #12345
+
+Dear Customer,
+
+Thank you for your recent purchase. Your order has been processed and shipped.
+
+Order Details:
+- Product: Premium Widget
+- Quantity: 2
+- Total Amount: $99.98
+- Payment Method: Credit Card
+
+Your invoice is attached. Please complete the payment within 30 days.
+
+Best regards,
+Sales Team

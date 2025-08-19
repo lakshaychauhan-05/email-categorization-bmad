@@ -1,0 +1,25 @@
+# Build outputs
+target/
+build/
+out/
+
+# Java / IDE
+*.class
+*.log
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.secret
+*.key
